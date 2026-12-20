@@ -1,0 +1,34 @@
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Synopsys Sentaurus TCAD temporary/binary/large simulation outputs
+*.tdr
+*.plt
+*.log
+*.out
+*.err
+*.sta
+*.bak
+*.cmd~
+n*_dvs.bnd
+n*_msh.tdr
+n*_des.tdr
+n*_des.plt
+pp*_des.cmd
+glog.txt
+.swb*
